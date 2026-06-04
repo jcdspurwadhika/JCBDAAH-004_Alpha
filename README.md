@@ -1,5 +1,5 @@
 # E-Commerce Customer Churn Analysis
-### Purwadhika Data & Business Analyst Bootcamp — Capstone Project 3
+### Purwadhika Data & Business Analyst Bootcamp — Final Project
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)
@@ -265,6 +265,6 @@ pip install pandas numpy matplotlib seaborn scipy scikit-learn statsmodels plotl
 
 **Yudha** & **Jessica**
 Purwadhika Data & Business Analyst Bootcamp
-Capstone Project 3 — 2026
+Final Project — 2026
 
 Dataset: [Kaggle — ankitverma2010](https://www.kaggle.com/datasets/ankitverma2010/ecommerce-customer-churn-analysis-and-prediction)
